@@ -10,7 +10,8 @@ const REPO_OPTIONS = {
   cacheTtlMs: 6 * 60 * 60 * 1000, // 6 hours
   selectedRepos: [ //Repos that are shown
     "PythonProjects",
-    "Homepage"
+    "Homepage",
+    "Qt-User-Interface-Programming"
   ],
 };
 
