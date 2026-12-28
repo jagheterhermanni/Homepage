@@ -1,4 +1,4 @@
 # Homepage
-https://jagheterhermanni.github.io/Homepage/
+https://villehautanen.com
 
 My Homepage, showcasing my projects and professional background.
