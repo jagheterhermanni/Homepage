@@ -23,9 +23,9 @@
         </ul>
 
         <div class="socials">
-          <a href="documents/ville_hautanen_cv_en.pdf" target="_blank">
+          <button type="button" class="cv-button" onclick="document.getElementById('cvDialog').showModal()">
             <img src="icons/resume.png" alt="Resume">
-          </a>
+          </button>
           <a href="https://github.com/jagheterhermanni" target="_blank">
             <img src="icons/github.svg" alt="GitHub">
           </a>
@@ -38,6 +38,17 @@
         </div>
       </div>
     </nav>
+
+    <dialog id="cvDialog" class="cv-dialog">
+      <div class="cv-content">
+        <h2>Open my CV</h2>
+        <a href="documents/ville_hautanen_cv_en.pdf" target="_blank">English CV</a>
+        <a href="documents/ville_hautanen_cv_fi.pdf" target="_blank">Finnish CV</a>
+        <form method="dialog">
+          <button>Close</button>
+        </form>
+      </div>
+    </dialog>
 
     <main class="main">
       <!-- The content loads from /pages and displays here-->
@@ -52,6 +63,16 @@
       </div>
     </footer>
 
+    <script>
+      const cvDialog = document.getElementById('cvDialog');
+
+      cvDialog.addEventListener('click', (e) => {
+        // close when clicking the backdrop or a CV link
+        if (e.target === cvDialog || e.target.closest('a')) {
+          cvDialog.close();
+        }
+      });
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <script src="github.js"></script>
     <script src="app.js"></script>
