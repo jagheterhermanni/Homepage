@@ -1,4 +1,4 @@
 # Homepage
 https://villehautanen.com
 
-My Homepage, showcasing my projects and professional background.
+Personal homepage, showcasing my experience, skills, and projects.
